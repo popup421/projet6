@@ -1,0 +1,59 @@
+﻿product_id,post_title,product_type,price,total_sales,stock_quantity,purchase_price,regle
+4039,Pierre Jean Villa Côte Rôtie Carmina 2017,Vin,46.0,3.0,3.0,23.77,erp
+4141,Champagne Gosset Grande Réserve,Champagne,39.0,8.0,123.0,24.86,web
+4142,Champagne Gosset Grand Millésime 2006,Champagne,53.0,4.0,125.0,32.15,web
+4144,Champagne Gosset Grand Rosé,Champagne,49.0,4.0,91.0,27.73,web
+4146,Champagne Mailly Grand Cru Brut Réserve,Champagne,29.5,6.0,86.0,17.55,web
+4147,Champagne Mailly Grand Cru Extra Brut Millésimé 2012,Champagne,33.0,8.0,100.0,18.48,web
+4148,Champagne Mailly Grand Cru Brut Rosé,Champagne,37.5,3.0,71.0,21.88,web
+4149,Champagne Mailly Grand Cru Intemporelle Rosé 2009,Champagne,69.0,5.0,101.0,40.25,web
+4150,Champagne Mailly Grand Cru Intemporelle 2010,Champagne,59.0,116.0,123.0,35.45,web
+4334,Champagne Gosset Grand Blanc de Blancs,Champagne,49.0,7.0,142.0,30.01,web
+4336,Champagne Mailly Grand Cru Blanc de Pinot Noir,Champagne,35.5,6.0,73.0,21.12,web
+4337,Champagne Mailly Grand Cru Les Echansons 2007,Champagne,83.0,0.0,145.0,48.9,web
+4348,Champagne Egly-Ouriet Grand Cru Brut Tradition,Champagne,59.0,5.0,125.0,34.76,web
+4350,Champagne Egly-Ouriet Grand Cru Extra Brut V.P.,Champagne,79.5,7.0,145.0,47.3,web
+4352,Champagne Egly-Ouriet Grand Cru Millésimé 2008,Champagne,225.0,11.0,0.0,137.81,web
+4353,Champagne Egly-Ouriet Grand Cru Brut Rosé,Champagne,79.5,14.0,127.0,45.91,web
+4356,Champagne Egly-Ouriet Premier Cru Les Vignes de Vrigny,Champagne,51.6,3.0,81.0,31.0,web
+4357,Champagne Larmandier-Bernier Latitude,Champagne,39.0,5.0,115.0,22.3,web
+4358,Champagne Larmandier-Bernier Grand Cru Vieilles Vignes du Levant 2008,Champagne,77.0,8.0,81.0,47.16,web
+4359,Champagne Larmandier-Bernier Grand Cru Les Chemins d'Avize 2011,Champagne,85.6,7.0,112.0,51.93,web
+4364,Wemyss Malts Blended Malt Scotch Whisky The Hive,Whisky,49.5,3.0,4.0,23.6,web
+4391,Wemyss Malts Blended Malt Scotch Whisky Peat Chimney,Whisky,49.5,5.0,7.0,22.01,web
+4392,Wemyss Malts Blended Malt Scotch Whisky Spice King,Whisky,49.5,3.0,3.0,22.01,web
+4393,Wemyss Malts Blended Malt Scotch Whisky Vanilla Burst,Whisky,57.0,3.0,5.0,26.13,web
+4394,Wemyss Malts Blended Malt Scotch Whisky Treacle Chest,Whisky,59.8,2.0,3.0,27.96,web
+4395,Wemyss Malts Blended Scotch Whisky Lord Elcho,Whisky,27.5,7.0,9.0,13.11,web
+4396,Wemyss Malts Blended Malt Scotch Whisky The Hive 12 ans,Whisky,62.0,0.0,0.0,28.42,web
+4397,Wemyss Malts Blended Malt Scotch Whisky The Hive Batch Strength,Whisky,59.0,3.0,5.0,27.31,web
+4398,Wemyss Malts Blended Malt Scotch Whisky Peat Chimney Batch Strength,Whisky,59.0,7.0,10.0,28.39,web
+4399,Wemyss Malts Blended Malt Scotch Whisky Spice King Batch Strength,Whisky,59.0,6.0,10.0,28.12,web
+4400,Cognac Frapin 1270,Cognac,44.0,9.0,12.0,21.18,web
+4401,Cognac Frapin VSOP,Cognac,62.5,3.0,5.0,27.21,web
+4402,Cognac Frapin VIP XO,Cognac,176.0,3.0,11.0,78.25,web
+4404,Cognac Frapin Château de Fontpinot XO,Cognac,108.5,4.0,17.0,52.22,web
+4405,Cognac Frapin Château de Fontpinot XO 1/2,Cognac,68.1,7.0,15.0,32.46,web
+4406,Cognac Frapin Château de Fontpinot 1989 20 Ans d'Age,Cognac,157.0,4.0,12.0,69.08,web
+4407,Cognac Frapin Cigar Blend,Cognac,104.0,5.0,14.0,46.71,web
+4885,Saumaize-Michelin Mâcon Vergisson Sur La Roche 2017,Vin,18.7,10.0,0.0,9.66,erp
+4954,Bon cadeau de 25€,Autre,25.0,7.0,23.0,13.3,web
+4970,Champagne Larmandier-Bernier Terre de Vertus Premier Cru 2011,Champagne,49.5,6.0,100.0,28.59,web
+5024,Champagne Agrapart &amp; Fils Les 7 Crus Brut Blanc de Blancs,Champagne,45.0,6.0,103.0,27.04,web
+5025,Champagne Agrapart &amp; Fils L'Avizoise Extra Brut Blanc de Blancs Grand Cru 2012,Champagne,112.0,6.0,136.0,68.6,web
+5026,Champagne Agrapart &amp; Fils Minéral Extra Brut Blanc de Blancs Grand Cru 2012,Champagne,86.8,9.0,101.0,50.13,web
+5027,Champagne Agrapart &amp; Fils Terroirs Brut Blanc de Blancs Grand Cru,Champagne,62.1,6.0,79.0,38.04,web
+5047,Champagne Petit Lebrun &amp; Fils Blanc de Blancs Grand Cru,Champagne,22.5,8.0,76.0,13.78,web
+5700,"Gilles Robin Crozes-Hermitage Rouge ""1920"" 2016",Vin,44.5,8.0,0.0,22.3,erp
+5756,Huile d'Olive Extra Vierge Planeta Selezione Chef 3L,Huile d'olive,42.2,5.0,9.0,25.85,web
+5760,Huile d'Olive Extra Vierge Planeta 50cl,Huile d'olive,13.1,7.0,24.0,8.43,web
+5761,Huiles d'Olive Extra Vierge Planeta 3x 10cl,Huile d'olive,19.5,10.0,125.0,12.07,web
+5892,Coteaux Champenois Egly-Ouriet Ambonnay Rouge 2016,Champagne,191.3,6.0,98.0,116.06,web
+5912,Kingsbarns Distillery Lowland Single Malt Whisky,Whisky,57.0,2.0,4.0,25.08,web
+5913,Darnley's London Dry Gin Original,Gin,36.0,10.0,7.0,17.16,web
+5914,Darnley's London Dry Gin Spiced,Gin,36.0,4.0,4.0,17.16,web
+5916,Wemyss Malts Single Cask Scotch Whisky Chocolate Moka Cake 2005 Strathclyde,Whisky,93.0,1.0,1.0,40.49,web
+5917,Wemyss Malts Single Cask Scotch Whisky Choc 'n' Nut Pretzel 2001 Bunnahabhain,Whisky,122.0,3.0,12.0,54.24,web
+5918,Wemyss Malts Single Cask Scotch Whisky Chai Caramel Latte 2002 Craigellachie,Whisky,114.0,3.0,12.0,52.25,web
+5932,Cognac Normandin Mercier VFC,Cognac,59.9,0.0,13.0,27.18,web
+6126,Champagne Gosset Célébris Vintage 2007,Champagne,135.0,5.0,138.0,80.33,web

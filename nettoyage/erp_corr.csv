@@ -1,0 +1,15 @@
+﻿product_id,onsale_web,price,stock_quantity,stock_status,purchase_price,regle
+4039_orig,1,46.0,3,outofstock,23.77,
+4039,1,46.0,3,instock,23.77,E4
+4864_orig,0,8.3,0,outofstock,9.99,
+4864,0,8.3,0,outofstock,9.99,E5
+4885_orig,1,18.7,0,instock,9.66,
+4885,1,18.7,0,outofstock,9.66,E4
+4973_orig,0,10.0,-10,outofstock,4.96,
+4973,0,10.0,0,outofstock,4.96,E3
+5700_orig,1,44.5,-1,outofstock,22.3,
+5700,1,44.5,0,outofstock,22.3,E3
+6324_orig,0,92.0,18,instock,99.0,
+6324,0,92.0,18,instock,99.0,E5
+7196_orig,0,31.0,55,instock,31.2,
+7196,0,31.0,55,instock,31.2,E5

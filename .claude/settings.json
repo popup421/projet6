@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "view_outline",
+      "Glob",
+      "Read",
+      "Grep"
+    ],
+    "ask": [
+      "write_file",
+      "edit_file",
+      "Bash"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(git push*)"
+    ]
+  }
+}

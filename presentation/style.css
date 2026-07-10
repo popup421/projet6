@@ -1,0 +1,100 @@
+/* ==========================================================================
+   1. ALIGNEMENT EN LIGNE DES BOUTONS RADIO (EVITE LE RETOUR À LA LIGNE)
+   ========================================================================== */
+/* Force le petit cercle et le texte à se mettre côte à côte */
+div[data-testid="stRadio"] label {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important; /* Espace entre le cercle et le texte */
+    cursor: pointer !important;
+    white-space: nowrap !important;
+}
+
+/* ==========================================================================
+   2. STRUCTURE & LARGEUR DE LA SIDEBAR (MENU DE GAUCHE)
+   ========================================================================== */
+/* Élargit la sidebar pour que tout tienne sur une seule ligne */
+div[data-testid="stSidebar"] {
+    min-width: 380px !important;
+    max-width: 420px !important;
+}
+
+/* ==========================================================================
+   3. MENU PRINCIPAL (HAUT)
+   ========================================================================== */
+/* Conteneur global de la barre (Fond gris clair) */
+div[data-testid="stRadio"] > div {
+    background-color: #e0e4ec !important;
+    padding: 10px 20px !important;
+    border-radius: 10px !important;
+    display: flex !important;
+    justify-content: space-around !important;
+    gap: 15px !important;
+    flex-direction: row !important; /* Force l'alignement horizontal des onglets */
+}
+
+/* Masque le titre du widget st.radio global */
+div[data-testid="stRadio"] label[data-testid="stWidgetLabel"] {
+    display: none !important;
+}
+
+/* Onglets du haut (Inactifs) - TEXTE GRAS & NOIR */
+div[data-testid="stRadio"] label {
+    background-color: transparent !important;
+    padding: 12px 25px !important;
+    border-radius: 8px !important;
+    transition: all 0.25s ease-in-out !important;
+    font-size: 20px !important;
+    font-weight: 800 !important; /* Menu très gras */
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+}
+
+/* Animation au survol (Hover) */
+div[data-testid="stRadio"] label:hover {
+    background-color: #c7cbd4 !important; /* Gris survol */
+    transform: translateY(-2px) !important;
+}
+
+/* Onglet sélectionné (Actif) - FOND GRIS FONCÉ & TEXTE BLANC */
+div[data-testid="stRadio"] [data-checked="true"] label,
+div[data-testid="stRadio"] div[aria-checked="true"] label {
+    background-color: #31333F !important; /* Fond gris foncé */
+    color: #ffffff !important; /* Texte blanc pour le contraste */
+    -webkit-text-fill-color: #ffffff !important;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Force la couleur de la puce sélectionnée dans le menu du haut à s'adapter si besoin */
+div[data-testid="stRadio"] [data-checked="true"] label div[role="presentation"] {
+    background-color: #ffffff !important;
+}
+
+/* ==========================================================================
+   4. MENU DE GAUCHE (SIDEBAR) - TEXTE EN NOIR IMPÉRATIF
+   ========================================================================== */
+/* Force la couleur noire sur l'intégralité des textes de la sidebar */
+[data-testid="stSidebar"] *, 
+[data-testid="stSidebar"] label, 
+[data-testid="stSidebar"] span, 
+[data-testid="stSidebar"] p, 
+[data-testid="stSidebar"] button p {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+}
+
+/* Tailles de police et pas de retour à la ligne dans la sidebar */
+[data-testid="stSidebar"] label, 
+[data-testid="stSidebar"] span, 
+[data-testid="stSidebar"] p {
+    font-size: 17px !important;
+    white-space: nowrap !important;
+}
+
+[data-testid="stSidebar"] div[data-testid="stRadio"] label {
+    font-size: 19px !important;
+    font-weight: 600 !important;
+    padding: 8px 12px !important;
+}
